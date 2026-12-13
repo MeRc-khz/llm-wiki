@@ -1,7 +1,7 @@
 ---
 title: The Deck — Social Music SaaS Platform
 created: 2026-11-08
-updated: 2026-11-18
+updated: 2026-12-13
 type: entity
 tags: [music, monetization, video, solana, agentic]
 sources: []
@@ -82,6 +82,13 @@ console errors      0
 Two defects the screenshots caught and the fix: the wordmark crop clipped the tag's descenders (the tag
 sits at rows 56–192 of the 1485 px insert, not the top 130), and the ghost buttons in the light store
 section were cream-on-cream and invisible.
+
+## Vector graphics (Qwen-SVG assessment, 2026-12-13)
+
+The Deck currently renders everything in Canvas 2D — no SVG anywhere in the tree. Vector generation
+([[qwen-svg]]) is therefore a **visual-layer** opportunity, not an engine change: generated inline-SVG UI
+artwork, image-to-SVG vectorization of the EP art for merch/NFT/landing use, and SVG-path export of the
+admin waveform trim. Full assessment and cheapest-first build order: [[ballademix-daw-svg-leverage]].
 
 ## The upload unit: a deck
 

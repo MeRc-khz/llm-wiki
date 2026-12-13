@@ -1189,3 +1189,14 @@ plays (245.6 s), CTA acts, 420 px mobile clean, 0 console errors. Two fixes from
 wordmark crop was clipping the tag (it lives at rows 56–192 of the insert), and the light store section's
 ghost buttons were cream-on-cream. `entities/the-deck-saas-platform.md` carries the section.
 
+## [2026-11-27] ingest | Shopify Collective — letting other Shopify stores carry our products
+- Researched Shopify Collective (official Help Center + Dev Docs): supplier/retailer model, price lists, auto order routing, payment splitting, 20–50% retailer margins, free with no minimum sales (former $50K gate removed Summer 2025), 38 countries / same-country + same-currency connection rule, Shopify Payments + Network Intelligence requirements.
+- Created: `concepts/shopify-collective.md` — order flow, supplier controls, retailer value prop, eligibility table, SvgDad fit (supplier-first play on `if3711-4m.myshopify.com`, wholesale pricing on $40 tees), and cheapest-first setup order; cross-linked to [[svgdad]], [[the-conglomerate-group]], [[lawnczar-qr-referral-network]], [[czarui]].
+- Raw sources: `raw/articles/shopify-collective-overview.md`, `shopify-collective-suppliers.md`, `shopify-collective-retailers.md`, `shopify-collective-requirements.md`.
+- Updated: `entities/svgdad.md` (Collective distribution section, sources, `updated` bump), `SCHEMA.md` (new tag category: shopify, ecommerce, collective, wholesale, dropshipping, supplier, retailer), `index.md` (55 pages).
+
+## [2026-12-13] ingest | Qwen-SVG — Qwen VLMs fine-tuned for SVG generation + Ballademic DAW leverage
+- Researched the "Qwen-SVG" family (not one model): OmniSVG-3B (Qwen2.5-VL-3B + SVG tokenizer, MMSVG-2M, Apache 2.0, ~17 GB VRAM), IntroSVG-Qwen2.5-VL-7B (CVPR 2026 generator-critic loop, SFT+DPO), StarVector, Qwen3-VL-8B Gym (RLRF, beats GPT-4o on VectorGym), LottieGPT, tiny Qwen3-0.6B option.
+- Created: `entities/qwen-svg.md` and `concepts/ballademix-daw-svg-leverage.md` (grounded verdict: DAW tree has zero SVG / all Canvas 2D; leverage is visual layer only; build order cheapest-first).
+- Raw sources: `raw/articles/qwen-svg-omnisvg-2025.md`, `qwen-svg-introsvg-2026.md`, `qwen-svg-landscape-2025-2026.md` (sha256 in frontmatter).
+- Updated: `entities/the-deck-saas-platform.md` (SVG section, updated bump), `SCHEMA.md` (Vector Graphics tags), `index.md` (57 pages).

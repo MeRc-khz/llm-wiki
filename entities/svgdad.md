@@ -1,10 +1,10 @@
 ---
 title: svgdad
 created: 2026-09-22
-updated: 2026-10-23
+updated: 2026-11-27
 type: entity
 tags: [monetization, workflow]
-sources: [raw/articles/savage-dad-style-guide.md]
+sources: [raw/articles/savage-dad-style-guide.md, raw/articles/shopify-collective-overview.md, raw/articles/shopify-collective-suppliers.md, raw/articles/shopify-collective-retailers.md, raw/articles/shopify-collective-requirements.md]
 confidence: medium
 contested: false
 contradictions: []
@@ -33,3 +33,8 @@ Entity: Savage Dad apparel storefront brand of [[the-conglomerate-group|The Cong
 - Dev Dashboard app client_id `491cb6e7...` → client-credentials grant (24h tokens, `write_products`)
 - Theme/file scopes (`read_themes`, `write_themes`, `read_files`) not yet granted — store theme work blocked on that
 - Products standardized: Vendor `SvgDad`, T-Shirt, $40, sizes S–2XL, tags `svgdad, streetwear, <drop>`
+
+## Shopify Collective — distribution play (2026-11-27)
+- Strategy: act as **supplier** on `if3711-4m.myshopify.com` so other Shopify stores can import SvgDad products (vendor `SvgDad`, $40 tees) via price lists, sell at retail, and we fulfill/ship — zero-CAC distribution, wholesale margin 50–80% of retail kept by us.
+- Also available as **retailer** to import complementary products into SvgDad without stock.
+- Full analysis, requirements, and setup order: [[shopify-collective]].

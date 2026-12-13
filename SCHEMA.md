@@ -55,6 +55,8 @@ All tags used must belong to this predefined taxonomy. To add a tag, document it
 - **Community Platforms:** `community`, `self-hosted`, `nostr`, `chat-platform`
 - **Game & Real-time:** `game-dev`, `unreal`, `character`, `animation`, `motion-capture`
 - **Local Commerce & LawnCzar:** `lawnczar`, `routing`, `map`, `itinerary`, `referral`, `crypto`, `solana`, `qr`, `affiliate`, `monetization`
+- **Ecommerce & Shopify:** `shopify`, `ecommerce`, `collective`, `wholesale`, `dropshipping`, `supplier`, `retailer`
+- **Vector Graphics:** `svg`, `vector-graphics`, `image-generation`
 
 ## Page Thresholds
 - **Create a Page:** When an entity/concept is central to one source, or is mentioned across 2+ separate sources.
