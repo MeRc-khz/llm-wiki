@@ -2,7 +2,7 @@
 
 > Content catalog. Every wiki page is listed under its type with a one-line summary.
 > Read this first to find relevant pages for any query.
-> Last updated: 2026-12-13 | Total pages: 57
+> Last updated: 2026-12-16 | Total pages: 59
 
 ## Entities
 - [[ballademix]] — A gamified Solana NFT collection featuring generative beats, cryptographic wallet hunts, and a video portal.
@@ -22,6 +22,7 @@
 - [[neurocanvas]] — A spatial canvas-based local and mobile wiki editor built with React and Tauri v2.
 - [[ntrafx-podcast]] — An audio series focusing on personal freedom, psychology, and structural efficiency.
 - [[paperclip-agent-roster]] — The core Paperclip agent roles (Coder, QA, UX, Security) mapped into standardized AIEOS formats.
+- [[ace-step-15]] — ACE-Step 1.5: MIT-licensed open-source music foundation model (LM planner + DiT, cover/repaint/vocal2BGM modes, <4GB VRAM offloaded, RunPod serverless).
 - [[qwen-svg]] — Qwen VLMs fine-tuned for SVG code generation (OmniSVG-3B, IntroSVG-7B, StarVector, Qwen3-VL Gym, LottieGPT).
 - [[quantum-mechanix]] — Cyberpunk noir microdrama premise centered on Kirk Kilohertz and decentralized Fanbase distribution.
 - [[roachcoach]] — A Progressive Web Application (PWA) from Houston, TX, integrating GPS positioning and gamified food truck swiping.
@@ -33,6 +34,7 @@
 
 ## Concepts
 - [[ballademix-daw-svg-leverage]] — Can Qwen-SVG help the Ballademic DAW? Visual-layer leverage only (icons, EP-art vectorization, SVG waveform export); zero audio leverage.
+- [[deck-remix-lane]] — Remix lane unlocked with the master: user describes a remix, ACE-Step 1.5 covers the lyric stems in the loop region, saved as its own arrangement; first free, credits after; ~$0.08-0.40/remix on RunPod.
 - [[bzr-intro-component]] — Second bzr-ui component: sequence-file intro overlay (mp4/gif/mjpeg/canvas) with play/pause/loop/scrub/skip and a content-ready advance rule.
 - [[bzr-ui-component-library]] — The dependency-free Web Component library: shared conventions, the container/sub-component split, and the Sequence contract.
 - [[agent-skills]] — The open Agent Skills standard and Unreal's native UAgentSkill: distilled, non-inherent knowledge for AI agents (novel, collegial, durable, parsimonious).

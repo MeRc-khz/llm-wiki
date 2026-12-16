@@ -1200,3 +1200,9 @@ ghost buttons were cream-on-cream. `entities/the-deck-saas-platform.md` carries 
 - Created: `entities/qwen-svg.md` and `concepts/ballademix-daw-svg-leverage.md` (grounded verdict: DAW tree has zero SVG / all Canvas 2D; leverage is visual layer only; build order cheapest-first).
 - Raw sources: `raw/articles/qwen-svg-omnisvg-2025.md`, `qwen-svg-introsvg-2026.md`, `qwen-svg-landscape-2025-2026.md` (sha256 in frontmatter).
 - Updated: `entities/the-deck-saas-platform.md` (SVG section, updated bump), `SCHEMA.md` (Vector Graphics tags), `index.md` (57 pages).
+
+## [2026-12-16] ingest | ACE-Step 1.5 + Deck Remix Lane design
+- Researched ACE-Step 1.5 (ACE Studio + StepFun, MIT, arXiv:2602.00744): LM planner + DiT, 48 kHz stereo, <2 s/song on A100, <4 GB VRAM offloaded (2B), XL 4B needs >=20 GB rec; modes: Cover, Repaint, Vocal2BGM, Stem Extract, Add Layer, Understand, LoRA style training; Python API + REST (`acestep-api` :8001).
+- Created: `entities/ace-step-15.md` (model, modes table, serving, cost) and `concepts/deck-remix-lane.md` (directive grounded in shipped engine: `renderExport` loop render as ACE input, `masterUnlocked()` gate, IndexedDB arrangements as remix storage, stems-shop rails for credits; cost math $0.07-0.15/remix warm on RunPod serverless A100/4090, sell $5-10; build order; open decisions with defaults).
+- Raw sources: `raw/articles/ace-step-15-model-2026.md`, `runpod-gpu-pricing-2026-12.md` (sha256 in frontmatter).
+- Updated: `entities/the-deck-saas-platform.md` (remix lane section, updated bump), `index.md` (59 pages).

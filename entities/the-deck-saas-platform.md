@@ -1,7 +1,7 @@
 ---
 title: The Deck — Social Music SaaS Platform
 created: 2026-11-08
-updated: 2026-12-13
+updated: 2026-12-16
 type: entity
 tags: [music, monetization, video, solana, agentic]
 sources: []
@@ -280,6 +280,10 @@ request object can never be adopted as state.
 2. **98 pad bars vs 92-bar map.** Last 6 bars run past the master. Default: cap at 92.
 3. **Five stems overrun bar 92** — `03, 04, 05, 06, 15`. Default: re-cut.
 4. **Gamified layer not built** — combo/streak, 24 levels, stars, leaderboard.
+
+## Remix lane (ACE-Step 1.5, designed 2026-12-16)
+
+Once the master unlocks, the deck gains a remix lane: the user describes a remix, ACE-Step 1.5 covers the lyric stems in the loop region, and the result is saved as its own arrangement. First remix free with the unlock; extra remixes sold as credits (~$0.08–$0.40 marginal cost on RunPod serverless). Design: [[deck-remix-lane]].
 
 ## Related
 * [[the-deck-catalog-saas-structure]] — the catalog → album → song → deck hierarchy, feed, favorites, and ownership/monetization model.
