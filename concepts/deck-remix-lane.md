@@ -60,8 +60,14 @@ worker when traffic exists; serverless flex still scales to zero at idle.
 
 ## Build order (cheapest first)
 
-1. **Worker container** — ACE-Step 1.5 turbo on RunPod Serverless (A100 80 GB or 4090), `acestep-api`
-   behind a small `/remix` shim: caption + reference FLAC in, FLAC out. Prove one loop render → one remix.
+1. **Worker container + proof — DONE 2026-12-16.** Worker code at `REPOS/ace-remix-worker`
+   (RunPod serverless handler, Dockerfile, deploy script; commit `6a5022f` + src_audio fix).
+   Proof run the same day on the ACE-Step HF Space (free, no key): a 4-bar loop render from the
+   live deck (`bzrlnx-mix-bar1-bar5.mp3`, 171 KB) + caption "boom bap hip hop remix" →
+   694 KB FLAC, 48 kHz stereo, 10.68 s, generated in 54.6 s, RMS 0.201 → 0.219 (new arrangement).
+   Verified on the live API: cover mode reads the **src_audio** field, mode value is lowercase
+   `cover`. Remaining for this step: the RunPod deploy itself — **blocked on a RUNPOD_API_KEY**
+   (none in env, vault, or repo config).
 2. **Deck UI** — remix lane row gated on `masterUnlocked()`; caption input; status/progress; play the result.
 3. **Arrangement save** — remix audio + caption + seed stored with the arrangement in IndexedDB.
 4. **Credits** — free-first-remix flag per wallet/session; Stripe product + webhook grant for extra credits.
@@ -69,8 +75,8 @@ worker when traffic exists; serverless flex still scales to zero at idle.
 
 ## Open decisions (defaults stated)
 
-- **Which stems are "the lyric stems"?** Default: the 17A/17B bed (the always-on vocal/melody source).
-  If the beds turn out instrumental, Stem Extract on the master loop is the fallback input.
+- **Which stems are "the lyric stems"?** Settled 2026-12-16 (Coupe): whatever is audible live in the
+  loop region — i.e. the `renderExport()` mix of the loop, effMuted respected. No lane-picking.
 - **SOLVE counts toward the unlock** (shipped in `c11472b`) — so the free remix is one SOLVE away.
   Default: keep; the credit costs ≤ $0.40.
 - **Remix length**: loop region only (10 s–2 min), default 4–8 bars at 90 BPM. Full-song remixes later.

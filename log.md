@@ -1206,3 +1206,9 @@ ghost buttons were cream-on-cream. `entities/the-deck-saas-platform.md` carries 
 - Created: `entities/ace-step-15.md` (model, modes table, serving, cost) and `concepts/deck-remix-lane.md` (directive grounded in shipped engine: `renderExport` loop render as ACE input, `masterUnlocked()` gate, IndexedDB arrangements as remix storage, stems-shop rails for credits; cost math $0.07-0.15/remix warm on RunPod serverless A100/4090, sell $5-10; build order; open decisions with defaults).
 - Raw sources: `raw/articles/ace-step-15-model-2026.md`, `runpod-gpu-pricing-2026-12.md` (sha256 in frontmatter).
 - Updated: `entities/the-deck-saas-platform.md` (remix lane section, updated bump), `index.md` (59 pages).
+
+## [2026-12-16] ingest | Remix lane step 1: worker built, loop->remix proven
+- "Lyric stems" settled (Coupe): whatever is audible live in the loop region = the renderExport mix, no lane-picking. Updated deck-remix-lane defaults.
+- Built REPOS/ace-remix-worker (RunPod serverless handler + Dockerfile + deploy; commits 6a5022f + src_audio fix): caption + reference FLAC in, remix FLAC out, ACE Cover task.
+- Proof (no RunPod key available — env/vault/repo all empty): 4-bar loop render from the live deck via headless Chrome -> ACE-Step 1.5 HF Space Cover mode -> 694 KB FLAC 48kHz stereo 10.68s in 54.6s, RMS 0.201->0.219. Live API notes: mode value lowercase 'cover', cover reads src_audio field, audio params need gradio.FileData meta.
+- Blocked: RunPod deploy needs RUNPOD_API_KEY from Coupe.
